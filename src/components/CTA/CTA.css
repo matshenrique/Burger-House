@@ -1,0 +1,53 @@
+.cta {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--color-red-dark) 0%, var(--color-red) 45%, var(--color-amber) 130%);
+  padding: var(--space-2xl) 0;
+  text-align: center;
+  isolation: isolate;
+}
+
+.cta__blob {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: rgba(18, 18, 18, 0.18);
+  top: -220px;
+  right: -120px;
+  z-index: -1;
+}
+
+.cta__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.cta__title {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  color: var(--color-bg);
+  text-transform: uppercase;
+}
+
+.cta__text {
+  color: rgba(18, 18, 18, 0.75);
+  font-size: 1.05rem;
+  max-width: 480px;
+  margin-bottom: var(--space-sm);
+}
+
+.cta__button {
+  background: var(--color-bg);
+  color: var(--color-white);
+  font-size: 1.05rem;
+  padding: 1.1rem 2.6rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.cta__button:hover {
+  background: var(--color-bg-elevated);
+  color: var(--color-amber);
+  transform: translateY(-4px);
+}
